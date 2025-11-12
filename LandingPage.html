@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alphabet Inc. — Empowering Digital Innovation for a Smarter Future</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            pinkSoft: '#FFD6E8',
+            purpleSoft: '#F3E8FF',
+            blueSoft: '#E3F2FD',
+            accentPink: '#EC4899',
+            accentPurple: '#9333EA',
+            accentBlue: '#6366F1',
+          },
+          fontFamily: {
+            display: ['Poppins', 'system-ui', 'sans-serif'],
+            body: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+
+    .typing::after { content: "|"; animation: blink 0.8s infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .hero-glow { text-shadow: 0 0 10px rgba(33,32,34,0.25), 0 0 20px rgba(191,191,196,0.25); }
+    .floating { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);} }
+
+    .fade-slide { animation: fadeInUp 1.2s ease forwards; }
+    @keyframes fadeInUp { from {opacity:0;transform:translateY(30px);} to {opacity:1;transform:translateY(0);} }
+
+    /* HERO SECTION - dynamic gradient */
+    .hero-gradient {
+      background: linear-gradient(145deg, #ffd6e8 0%, #f3e8ff 45%, #dfe9ff 100%);
+      background-attachment: fixed;
+      transition: background 0.5s ease-in-out;
+    }
+
+    /* CURVED DIVIDER between sections */
+    .divider-top {
+      position: relative;
+    }
+    .divider-top::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 120px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120"><path fill="%23ffffff" fill-opacity="1" d="M0,64L80,58.7C160,53,320,43,480,53.3C640,64,800,96,960,117.3C1120,139,1280,149,1360,154.7L1440,160L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"></path></svg>');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: top;
+      transform: translateY(-1px);
+    }
+
+    /* ABOUT SECTION BACKGROUND (contrasting but soft) */
+    .about-gradient {
+      background: linear-gradient(180deg, rgba(255,255,255,0.9) 0%, #ffeaf3 100%);
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 1rem;
+      border: 1px solid rgba(255,255,255,0.4);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+
+<body class="font-body text-slate-900">
+  <!-- HEADER -->
+  <header class="fixed top-0 w-full bg-white/40 backdrop-blur-md shadow-md z-50">
+    <nav class="max-w-6xl mx-auto px-6 py-3 flex justify-between items-center">
+      <h1 class="font-display text-lg font-bold tracking-tight text-accentPurple">
+        Alphabet<span class="text-accentBlue"> Inc.</span>
+      </h1>
+      <ul class="hidden md:flex gap-6 text-sm font-medium">
+        <li><a href="#hero" class="hover:text-accentPink transition">Home</a></li>
+        <li><a href="#about" class="hover:text-accentPink transition">About</a></li>
+        <li><a href="#contact" class="hover:text-accentPink transition">Contact</a></li>
+      </ul>
+      <a href="#contact" class="hidden md:inline-block bg-accentPurple text-white px-4 py-2 rounded-full text-xs font-semibold hover:bg-accentBlue transition">
+        Contact Us
+      </a>
+    </nav>
+  </header>
+
+ <!-- HERO -->
+<section id="hero" class="hero-gradient min-h-[90vh] flex items-center relative overflow-hidden pt-28 pb-20 divider-top">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+    
+    <!-- LEFT -->
+    <div class="text-center md:text-left fade-slide space-y-8">
+      <h2 class="font-display text-4xl md:text-5xl font-bold leading-snug hero-glow">
+        Empowering <span class="text-accentPink drop-shadow-md">Digital Innovation</span><br>
+        for a <span class="text-accentBlue typing drop-shadow-md">Smarter Future</span>
+      </h2>
+
+      <p class="text-slate-700 max-w-md mx-auto md:mx-0 floating-smooth mt-6">
+        Alphabet Inc. leads global transformation through technology, artificial intelligence, and cloud computing — paving the way toward a sustainable digital world.
+      </p>
+
+      <div class="flex flex-wrap md:flex-nowrap justify-center md:justify-start gap-4 pt-5">
+        <a href="#about" class="bg-accentBlue text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-accentPurple transition shadow-md hover:shadow-lg">
+          Explore Technology
+        </a>
+        <a href="#contact" class="border border-accentBlue text-accentBlue px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-accentBlue hover:text-white transition shadow-sm hover:shadow-md">
+          Learn More
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="fade-slide relative md:block hidden" style="animation-delay:0.3s;">
+      <div class="bg-white/80 backdrop-blur-lg rounded-3xl shadow-lg border border-slate-200 p-8 floating transition-transform duration-700 hover:scale-[1.03]">
+        <h3 class="font-display text-xl font-semibold mb-5 text-slate-800 text-center">Business Segments</h3>
+        <div class="grid gap-5">
+          <div class="flex items-center gap-3 bg-blueSoft/40 border border-blueSoft/50 rounded-2xl px-4 py-3 hover:shadow-md hover:translate-x-1 transition">
+            <div class="h-8 w-8 flex items-center justify-center rounded-xl bg-accentBlue/10 text-accentBlue text-lg">🌐</div>
+            <div><p class="text-sm font-semibold text-accentBlue">Google Services</p><p class="text-[11px] text-slate-600">Search, Maps, YouTube, Android</p></div>
+          </div>
+          <div class="flex items-center gap-3 bg-purpleSoft/40 border border-purpleSoft/50 rounded-2xl px-4 py-3 hover:shadow-md hover:translate-x-1 transition">
+            <div class="h-8 w-8 flex items-center justify-center rounded-xl bg-accentPurple/10 text-accentPurple text-lg">☁️</div>
+            <div><p class="text-sm font-semibold text-accentPurple">Google Cloud & AI</p><p class="text-[11px] text-slate-600">AI & global cloud infrastructure</p></div>
+          </div>
+          <div class="flex items-center gap-3 bg-pinkSoft/50 border border-pinkSoft/60 rounded-2xl px-4 py-3 hover:shadow-md hover:translate-x-1 transition">
+            <div class="h-8 w-8 flex items-center justify-center rounded-xl bg-accentPink/10 text-accentPink text-lg">🚀</div>
+            <div><p class="text-sm font-semibold text-accentPink">Other Bets</p><p class="text-[11px] text-slate-600">Waymo, Verily, X Labs</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="absolute -z-10 top-[40%] left-[45%] w-[300px] h-[300px] bg-pink-300/25 blur-3xl rounded-full animate-[orbFloat_10s_ease-in-out_infinite]"></div>
+      <div class="absolute -z-10 bottom-[20%] right-[40%] w-[250px] h-[250px] bg-blue-300/20 blur-3xl rounded-full animate-[orbFloat_12s_ease-in-out_infinite]"></div>
+    </div>
+  </div>
+
+  <style>
+    /* smooth float (less vertical movement to prevent overlap) */
+    .floating-smooth {
+      animation: floatSmooth 7s ease-in-out infinite;
+    }
+    @keyframes floatSmooth {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); } /* only small movement now */
+    }
+
+    /* extra responsive vertical spacing */
+    @media (max-width: 768px) {
+      #hero h2 { line-height: 1.3; }
+      #hero p { margin-top: 1.2rem; }
+    }
+  </style>
+</section>
+
+
+     <!-- ABOUT SECTION (Enhanced with subtle title shadows) -->
+  <section id="about" class="relative py-24 overflow-hidden">
+    <!-- Soft gradient background -->
+    <div class="absolute inset-0 bg-gradient-to-b from-pink-50 via-purpleSoft/40 to-white"></div>
+
+    <!-- Decorative waves -->
+    <div class="absolute top-0 left-0 w-full overflow-hidden leading-none rotate-180">
+      <svg viewBox="0 0 1440 320">
+        <path fill="#fff" fill-opacity="1" d="M0,96L48,85.3C96,75,192,53,288,85.3C384,117,480,203,576,218.7C672,235,768,181,864,170.7C960,160,1056,192,1152,208C1248,224,1344,224,1392,224L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+      </svg>
+    </div>
+
+    <div class="relative max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
+      <!-- LEFT CONTENT -->
+      <div class="space-y-6 fade-slide">
+        <h2 class="font-display text-3xl font-bold text-slate-900 flex items-center gap-2 drop-shadow-md">
+          <span class="text-accentPink">About</span> Alphabet Inc.
+        </h2>
+        <p class="text-slate-700 leading-relaxed bg-white/70 backdrop-blur-sm rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+          Founded in 2015, <strong>Alphabet Inc.</strong> serves as the umbrella company uniting Google and its ecosystem of visionary ventures.
+          This structure cultivates <span class="text-accentPurple font-medium">independent innovation</span> across artificial intelligence, 
+          cloud computing, healthcare, and emerging technologies shaping our future.
+        </p>
+        <p class="text-slate-700 leading-relaxed bg-white/70 backdrop-blur-sm rounded-2xl p-4 shadow-sm hover:shadow-md transition">
+          With a mission to <span class="text-accentBlue font-medium">organize the world’s information responsibly</span>, 
+          Alphabet is committed to sustainability, transparency, and technological empowerment that drives global progress.
+        </p>
+
+        <h3 class="font-display text-2xl font-semibold text-accentBlue mb-3 drop-shadow-sm">Alphabet Products & Services</h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="p-4 bg-white rounded-2xl border border-pinkSoft/60 shadow-sm hover:shadow-lg transition flex items-start gap-3">
+            <div class="text-xl">📧</div><div><h4 class="font-semibold text-accentPink">Gmail</h4><p class="text-sm text-slate-600">Smart email platform.</p></div>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-blueSoft/60 shadow-sm hover:shadow-lg transition flex items-start gap-3">
+            <div class="text-xl">🤖</div><div><h4 class="font-semibold text-accentBlue">Android</h4><p class="text-sm text-slate-600">Open-source mobile OS.</p></div>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-purpleSoft/60 shadow-sm hover:shadow-lg transition flex items-start gap-3">
+            <div class="text-xl">🎥</div><div><h4 class="font-semibold text-accentPurple">YouTube</h4><p class="text-sm text-slate-600">Video-sharing platform.</p></div>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-blueSoft/60 shadow-sm hover:shadow-lg transition flex items-start gap-3">
+            <div class="text-xl">🛍️</div><div><h4 class="font-semibold text-accentBlue">Google Play</h4><p class="text-sm text-slate-600">Digital marketplace.</p></div>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-pinkSoft/60 shadow-sm hover:shadow-lg transition flex items-start gap-3">
+            <div class="text-xl">🗺️</div><div><h4 class="font-semibold text-accentPink">Google Maps</h4><p class="text-sm text-slate-600">Navigation & mapping.</p></div>
+          </div>
+          <div class="p-4 bg-white rounded-2xl border border-purpleSoft/60 shadow-sm hover:shadow-lg transition flex items-start gap-3">
+            <div class="text-xl">🌐</div><div><h4 class="font-semibold text-accentPurple">Google Chrome</h4><p class="text-sm text-slate-600">Modern web browser.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="space-y-6 fade-slide">
+        <h2 class="font-display text-3xl font-bold text-slate-900 flex items-center gap-2 drop-shadow-md">
+          <span class="text-accentBlue">The Strategy</span> Behind Alphabet’s Segmentation
+        </h2>
+        <div class="space-y-5 mt-4">
+          <div class="rounded-2xl bg-white/80 border border-blueSoft/60 p-5 shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-semibold text-accentBlue text-lg mb-1">Risk Management</h3>
+            <p class="text-slate-700 text-sm">Segregating experimental divisions reduces operational risks while accelerating innovation.</p>
+          </div>
+          <div class="rounded-2xl bg-white/80 border border-purpleSoft/60 p-5 shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-semibold text-accentPurple text-lg mb-1">Business Transparency</h3>
+            <p class="text-slate-700 text-sm">Structured governance builds investor confidence and accountability across all sectors.</p>
+          </div>
+          <div class="rounded-2xl bg-white/80 border border-pinkSoft/60 p-5 shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-semibold text-accentPink text-lg mb-1">Product & Service Diversification</h3>
+            <p class="text-slate-700 text-sm">Investments in diverse technologies strengthen adaptability and sustainable growth.</p>
+          </div>
+          <div class="rounded-2xl bg-white/80 border border-blueSoft/60 p-5 shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-semibold text-accentBlue text-lg mb-1">Innovative Disruption</h3>
+            <p class="text-slate-700 text-sm">Fueling breakthroughs that redefine industries through bold, research-driven exploration.</p>
+          </div>
+          <div class="rounded-2xl bg-white/80 border border-purpleSoft/60 p-5 shadow-md hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-semibold text-accentPurple text-lg mb-1">Focus & Excellence</h3>
+            <p class="text-slate-700 text-sm">Pursuing excellence through precision, performance, and meaningful technological impact.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+      <!-- CONTACT (Enhanced and Fully Styled) -->
+  <section id="contact" class="relative py-24 overflow-hidden">
+    <!-- Dynamic Gradient Background -->
+    <div class="absolute inset-0 bg-gradient-to-br from-pink-100 via-blue-100 to-purple-100 animate-[gradientMove_10s_ease_infinite]"></div>
+
+    <!-- Floating Animated Glows -->
+    <div class="absolute top-[20%] left-[25%] w-[300px] h-[300px] bg-pink-300/40 bg-orb"></div>
+    <div class="absolute bottom-[15%] right-[20%] w-[350px] h-[350px] bg-blue-300/40 bg-orb"></div>
+
+    <div class="relative max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <!-- Text Section -->
+      <div class="space-y-5 fade-slide">
+        <h2 class="font-display text-3xl font-bold text-accentPurple drop-shadow-sm">
+          Get in Touch with Us!
+        </h2>
+        <p class="text-slate-800 leading-relaxed">
+          <span class="italic font-medium text-accentBlue">Let’s build something extraordinary together.</span><br>
+          We welcome collaborations, joint research, and discussions about the future of technology.
+          Send your message via the form beside — together we create tomorrow’s innovation.
+        </p>
+      </div>
+
+      <!-- Contact Form -->
+      <form
+        class="relative bg-white/80 backdrop-blur-lg border border-white/50 rounded-2xl shadow-lg p-6 hover:shadow-2xl transition transform hover:-translate-y-1 floating">
+        <div class="grid grid-cols-2 gap-4 mb-4">
+          <input type="text" placeholder="Full Name"
+            class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accentPurple placeholder-slate-400" />
+          <input type="email" placeholder="Email"
+            class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accentPurple placeholder-slate-400" />
+        </div>
+        <textarea rows="4" placeholder="Your Message..."
+          class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-accentPurple mb-4 placeholder-slate-400"></textarea>
+        <button
+          class="w-full py-2.5 rounded-full font-semibold text-sm text-white bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 hover:scale-105 hover:shadow-lg transition-all duration-300">
+          Send Message
+        </button>
+
+        <!-- Social Links -->
+        <div class="flex justify-center gap-4 mt-5 text-lg">
+          <a href="#" class="text-accentBlue hover:text-accentPurple transition"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="text-accentPink hover:text-accentBlue transition"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="text-accentPurple hover:text-accentPink transition"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="text-accentBlue hover:text-accentPurple transition"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+
+        <!-- Inspirational Quote -->
+        <p class="text-center text-xs text-slate-500 mt-4 italic">
+          “Innovation starts with a conversation.”
+        </p>
+      </form>
+    </div>
+
+    <style>
+      @keyframes gradientMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0); opacity: 0.8; }
+        50% { transform: translateY(-25px); opacity: 1; }
+      }
+
+      @keyframes formFloat {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-6px); }
+      }
+
+      @keyframes bgPulse {
+        0%, 100% { opacity: 0.4; transform: scale(1); }
+        50% { opacity: 0.8; transform: scale(1.1); }
+      }
+
+      .bg-orb {
+        position: absolute;
+        border-radius: 9999px;
+        filter: blur(80px);
+        opacity: 0.6;
+        animation: bgPulse 10s ease-in-out infinite;
+      }
+
+      .floating {
+        animation: formFloat 6s ease-in-out infinite;
+      }
+
+      input:focus, textarea:focus {
+        box-shadow: 0 0 10px rgba(147, 51, 234, 0.25);
+      }
+    </style>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  </section>
+
+
+
+  <!-- FOOTER -->
+  <footer class="bg-white/60 backdrop-blur-md border-t border-pinkSoft py-6 text-center text-sm text-slate-700">
+    <p>© <span id="year"></span> Alphabet Inc. | Khintan Rachelia – 2355061009 – TA PPW-E Judul 3</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
